@@ -1,6 +1,6 @@
 # video_install_app_privacy_policy
 
-iOS アプリ「マイコレ」のプライバシーポリシー・利用規約を GitHub Pages で配信するためのリポジトリです。
+iOS アプリ「MuchuBox」のプライバシーポリシー・利用規約を GitHub Pages で配信するためのリポジトリです。
 
 ## 公開 URL (GitHub Pages)
 
