@@ -25,6 +25,7 @@
 		.cta { background:linear-gradient(135deg,#6366f1,#a78bfa); border:0; }
 		.cta h2 { color:#fff; }
 		.cta p { color:rgba(255,255,255,.9); }
+		.empty { color:var(--muted); font-size:14px; padding:6px 0 2px; }
 	</style>
 </head>
 <body>
@@ -48,31 +49,12 @@
 
 		<div class="card">
 			<h2 style="margin-top:0">検討中</h2>
-			<div class="item">
-				<i class="dot plan"></i>
-				<div class="body">
-					<strong>毎月の軌跡を遡って見る<span class="tag feature">機能</span></strong>
-					<small>過去の月のヒートマップ・アクティブ日数を切り替えて振り返れるように。</small>
-				</div>
-			</div>
-			<div class="item">
-				<i class="dot plan"></i>
-				<div class="body">
-					<strong>フォルダの並び替え・カスタム順<span class="tag feature">機能</span></strong>
-					<small>コレクションのフォルダを手動で好きな順に並べたい。</small>
-				</div>
-			</div>
+			<p class="empty">いまのところありません。アプリ内「リクエスト」タブの要望を参考に検討していきます。</p>
 		</div>
 
 		<div class="card">
 			<h2 style="margin-top:0">開発中</h2>
-			<div class="item">
-				<i class="dot wip"></i>
-				<div class="body">
-					<strong>リクエスト機能（共有フィードバック）<span class="tag feature">機能</span></strong>
-					<small>要望・バグ報告を投稿、いいねで人気を可視化、コメントで議論。</small>
-				</div>
-			</div>
+			<p class="empty">いまのところありません。</p>
 		</div>
 
 		<div class="card">
@@ -80,22 +62,85 @@
 			<div class="item">
 				<i class="dot done"></i>
 				<div class="body">
-					<strong>動画の圧縮（HEVC 再エンコード）<span class="tag feature">機能</span></strong>
-					<small>画質を保ちつつ容量を削減。コレクションのメニューから実行。</small>
+					<strong>内蔵ブラウザで保存<span class="tag feature">機能</span></strong>
+					<small>アプリ内ブラウザでサイトを開くと動画・画像・音声を自動で見つけて保存できます。</small>
 				</div>
 			</div>
 			<div class="item">
 				<i class="dot done"></i>
 				<div class="body">
-					<strong>内蔵ブラウザのタブ機能<span class="tag feature">機能</span></strong>
-					<small>Chrome 風に複数タブを開いて取り込み作業ができるように。</small>
+					<strong>ブラウザのタブ機能<span class="tag feature">機能</span></strong>
+					<small>Chrome 風に複数タブを開いて、取り込み作業を並行して進められます。</small>
 				</div>
 			</div>
 			<div class="item">
 				<i class="dot done"></i>
 				<div class="body">
-					<strong>ホームの軌跡カードの日数表示を修正<span class="tag bug">バグ</span></strong>
-					<small>「月間 ○日」が表示中の月と一致するように。</small>
+					<strong>URL から直接保存<span class="tag feature">機能</span></strong>
+					<small>メディアの URL を貼り付けるだけで保存。コピー済みの URL は自動で入力されます。</small>
+				</div>
+			</div>
+			<div class="item">
+				<i class="dot done"></i>
+				<div class="body">
+					<strong>写真アプリから取り込み<span class="tag feature">機能</span></strong>
+					<small>カメラロールの動画・画像をまとめてコレクションへ移動できます。</small>
+				</div>
+			</div>
+			<div class="item">
+				<i class="dot done"></i>
+				<div class="body">
+					<strong>フォルダで整理<span class="tag feature">機能</span></strong>
+					<small>無限階層のフォルダ・並び替え・検索・カスタム順で自由に整理できます。</small>
+				</div>
+			</div>
+			<div class="item">
+				<i class="dot done"></i>
+				<div class="body">
+					<strong>シークレットフォルダ<span class="tag feature">機能</span></strong>
+					<small>PIN や Face ID で守られた、人に見られたくないファイル専用のフォルダ。</small>
+				</div>
+			</div>
+			<div class="item">
+				<i class="dot done"></i>
+				<div class="body">
+					<strong>高機能プレイヤー<span class="tag feature">機能</span></strong>
+					<small>倍速・区間リピート・スリープタイマー・タイムスタンプメモ・字幕(SRT)に対応。</small>
+				</div>
+			</div>
+			<div class="item">
+				<i class="dot done"></i>
+				<div class="body">
+					<strong>ピクチャ・イン・ピクチャ<span class="tag feature">機能</span></strong>
+					<small>他のアプリを使いながら小窓で再生を続けられます。</small>
+				</div>
+			</div>
+			<div class="item">
+				<i class="dot done"></i>
+				<div class="body">
+					<strong>動画の圧縮<span class="tag feature">機能</span></strong>
+					<small>画質を保ちつつ容量を削減。コレクションのメニューから実行できます。</small>
+				</div>
+			</div>
+			<div class="item">
+				<i class="dot done"></i>
+				<div class="body">
+					<strong>思い出（視聴のふり返り）<span class="tag feature">機能</span></strong>
+					<small>視聴統計・ヒートマップ・ランキングで、自分の使い方を振り返れます。</small>
+				</div>
+			</div>
+			<div class="item">
+				<i class="dot done"></i>
+				<div class="body">
+					<strong>アプリロック<span class="tag feature">機能</span></strong>
+					<small>起動時に Face ID / Touch ID でロック。バックグラウンドでは中身を隠します。</small>
+				</div>
+			</div>
+			<div class="item">
+				<i class="dot done"></i>
+				<div class="body">
+					<strong>リクエスト機能<span class="tag feature">機能</span></strong>
+					<small>要望・バグ報告を投稿、いいねで人気を可視化、コメントで議論できます。</small>
 				</div>
 			</div>
 		</div>
