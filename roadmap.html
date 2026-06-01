@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>MuchuBox - ロードマップ</title>
+	<meta name="description" content="iOS アプリ「MuchuBox」の開発ロードマップ。検討中・開発中・リリース済みの機能。" />
+	<link rel="stylesheet" href="styles.css" />
+	<style>
+		.legend { display:flex; gap:16px; flex-wrap:wrap; margin:8px 0 24px; }
+		.legend span { display:inline-flex; align-items:center; gap:6px; color:var(--muted); font-size:13px; }
+		.dot { width:10px; height:10px; border-radius:50%; display:inline-block; }
+		.dot.plan { background:#a78bfa; }
+		.dot.wip { background:#22d3ee; }
+		.dot.done { background:#22d3a0; }
+		.item { display:flex; align-items:flex-start; gap:12px; padding:14px 0; border-top:1px solid var(--border); }
+		.item:first-child { border-top:0; }
+		.item .dot { margin-top:7px; flex:0 0 auto; }
+		.item .body { flex:1; }
+		.item .body strong { display:block; font-weight:700; margin-bottom:2px; }
+		.item .body small { color:var(--muted); font-size:13px; }
+		.tag { font-size:11px; font-weight:700; padding:2px 8px; border-radius:999px; margin-left:8px; vertical-align:middle; }
+		.tag.feature { background:rgba(99,102,241,.18); color:#a5b4fc; }
+		.tag.bug { background:rgba(255,77,109,.18); color:#ff90a3; }
+		.cta { background:linear-gradient(135deg,#6366f1,#a78bfa); border:0; }
+		.cta h2 { color:#fff; }
+		.cta p { color:rgba(255,255,255,.9); }
+	</style>
+</head>
+<body>
+	<div class="container">
+		<header class="site">
+			<a class="brand" href="./">MuchuBox</a>
+			<nav>
+				<a href="roadmap.html">ロードマップ</a>
+				<a href="privacy.html">プライバシー</a>
+				<a href="terms.html">利用規約</a>
+			</nav>
+		</header>
+
+		<h1>ロードマップ</h1>
+		<p class="lead">MuchuBox の開発予定です。アプリ内「リクエスト」タブの要望やいいねを参考に、優先度を決めています。</p>
+		<div class="legend">
+			<span><i class="dot plan"></i>検討中</span>
+			<span><i class="dot wip"></i>開発中</span>
+			<span><i class="dot done"></i>リリース済み</span>
+		</div>
+
+		<div class="card">
+			<h2 style="margin-top:0">検討中</h2>
+			<div class="item">
+				<i class="dot plan"></i>
+				<div class="body">
+					<strong>毎月の軌跡を遡って見る<span class="tag feature">機能</span></strong>
+					<small>過去の月のヒートマップ・アクティブ日数を切り替えて振り返れるように。</small>
+				</div>
+			</div>
+			<div class="item">
+				<i class="dot plan"></i>
+				<div class="body">
+					<strong>フォルダの並び替え・カスタム順<span class="tag feature">機能</span></strong>
+					<small>コレクションのフォルダを手動で好きな順に並べたい。</small>
+				</div>
+			</div>
+		</div>
+
+		<div class="card">
+			<h2 style="margin-top:0">開発中</h2>
+			<div class="item">
+				<i class="dot wip"></i>
+				<div class="body">
+					<strong>リクエスト機能（共有フィードバック）<span class="tag feature">機能</span></strong>
+					<small>要望・バグ報告を投稿、いいねで人気を可視化、コメントで議論。</small>
+				</div>
+			</div>
+		</div>
+
+		<div class="card">
+			<h2 style="margin-top:0">リリース済み</h2>
+			<div class="item">
+				<i class="dot done"></i>
+				<div class="body">
+					<strong>動画の圧縮（HEVC 再エンコード）<span class="tag feature">機能</span></strong>
+					<small>画質を保ちつつ容量を削減。コレクションのメニューから実行。</small>
+				</div>
+			</div>
+			<div class="item">
+				<i class="dot done"></i>
+				<div class="body">
+					<strong>内蔵ブラウザのタブ機能<span class="tag feature">機能</span></strong>
+					<small>Chrome 風に複数タブを開いて取り込み作業ができるように。</small>
+				</div>
+			</div>
+			<div class="item">
+				<i class="dot done"></i>
+				<div class="body">
+					<strong>ホームの軌跡カードの日数表示を修正<span class="tag bug">バグ</span></strong>
+					<small>「月間 ○日」が表示中の月と一致するように。</small>
+				</div>
+			</div>
+		</div>
+
+		<div class="card cta">
+			<h2 style="margin-top:0">要望を送る</h2>
+			<p>欲しい機能や不具合は、アプリ内の「リクエスト」タブから投稿できます。いいねが多い要望ほど優先して検討します。</p>
+		</div>
+
+		<footer class="site">
+			© Takumi Kosaka. All rights reserved.
+		</footer>
+	</div>
+</body>
+</html>
