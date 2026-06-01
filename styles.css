@@ -124,3 +124,41 @@ footer.site {
 	font-size: 13px;
 	text-align: center;
 }
+
+/* スマホ対応 */
+@media (max-width: 600px) {
+	.container {
+		padding: 32px 16px 72px;
+	}
+
+	header.site {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 12px;
+		padding-bottom: 24px;
+		margin-bottom: 24px;
+	}
+
+	header.site nav {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 16px;
+	}
+
+	header.site nav a {
+		margin-left: 0;
+	}
+
+	h1 {
+		font-size: 26px;
+	}
+
+	h2 {
+		font-size: 18px;
+		margin: 32px 0 10px;
+	}
+
+	.card {
+		padding: 16px 18px;
+	}
+}
